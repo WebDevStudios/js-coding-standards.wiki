@@ -34,6 +34,9 @@ _____________
 npm -g remove eslint-plugin-webdevstudios
 ```
 
+_______
+
+Then install using the steps found [here](https://github.com/WebDevStudios/js-coding-standards).
 ________
 
 ## Editor Configuration
