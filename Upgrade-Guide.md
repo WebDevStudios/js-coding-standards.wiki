@@ -10,11 +10,13 @@ First, [remove WDS-Coding-Standards](https://github.com/WebDevStudios/php-coding
 
 You do not need to remove the below packages, for instance, if you are using them globally for other standards, etc. But, removing them will ensure better compatibility with `js-coding-standards`.
 
+_______
+
+Use `npm -g list --depth=0` and see if the below packages are in the list. If it is, it is recommended you remove it from your global install using:
+
 _________
 
 ## Remove `eslint` if it is installed globally
-
-Use `npm -g list --depth=0` and see if `eslint` is in the list. If it is, it is recommended you remove it from your global install using:
 
 ```bash
 npm -g remove eslint
