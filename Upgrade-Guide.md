@@ -41,7 +41,7 @@ If you were previously using WDS-Coding-Standards, you might have your editor se
           "excludes": []
 ```
 
-You'll want to remove the `--config` and `--no-eslintrc` options:
+You'll want to remove the `--config` and `--no-eslintrc` options (or any executable options that point to any global paths):
 
 ```json
           "disable": false,
