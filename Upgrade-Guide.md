@@ -1,0 +1,55 @@
+_Draft/WIP_
+
+____________________
+
+If you are planning on using `js-coding-standards`, and have previously used [WDS-Coding-Standards](https://github.com/WebDevStudios/WDS-Coding-Standards), please follow this guide to upgrade your setup.
+
+First, [remove WDS-Coding-Standards](https://github.com/WebDevStudios/php-coding-standards/wiki/Upgrade-Guide#remove-wds-coding-standards)
+
+## Remove `eslint` if it is installed globally
+
+Use `npm -g list --depth=0` and see if `eslint` is in the list. If it is, it is recommended you remove it from your global install using:
+
+```bash
+npm -g remove eslint
+```
+
+## Remove `eslint-config-wordpress` packages if installed globally
+
+```bash
+npm -g remove eslint-config-wordpress
+```
+
+## Remove `eslint-plugin-webdevstudios` package if installed globally
+
+```bash
+npm -g remove eslint-plugin-webdevstudios
+```
+
+________
+
+## Editor Configuration
+
+If you were previously using WDS-Coding-Standards, you might have your editor setup to use it globally, for instance, in Sublime Text, it looks like:
+
+```json
+          "disable": false,
+          "args": [
+            "--config=/Users/aubreypwd/.composer/vendor/webdevstudios/wds-coding-standards/WebDevStudios/.eslintrc.js",
+            "--no-eslintrc"
+          ],
+          "excludes": []
+```
+
+You'll want to remove the `--config` and `--no-eslintrc` options:
+
+```json
+          "disable": false,
+          "args": [
+          ],
+          "excludes": []
+```
+
+You'll also want to disable and JSHint setup you might have installed too.
+
+**Your editor specifics may vary.**
