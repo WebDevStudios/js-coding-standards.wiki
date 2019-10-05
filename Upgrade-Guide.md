@@ -18,11 +18,15 @@ Use `npm -g list --depth=0` and see if `eslint` is in the list. If it is, it is 
 npm -g remove eslint
 ```
 
+__________
+
 ## Remove `eslint-config-wordpress` packages if installed globally
 
 ```bash
 npm -g remove eslint-config-wordpress
 ```
+
+_____________
 
 ## Remove `eslint-plugin-webdevstudios` package if installed globally
 
