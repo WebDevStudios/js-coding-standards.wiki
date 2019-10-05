@@ -8,6 +8,8 @@ ___________
 
 First, [remove WDS-Coding-Standards](https://github.com/WebDevStudios/php-coding-standards/wiki/Upgrade-Guide#remove-wds-coding-standards)
 
+You do not need to remove the below packages, for instance, if you are using them globally for other standards, etc. But, removing them will ensure better compatibility with `js-coding-standards`.
+
 _________
 
 ## Remove `eslint` if it is installed globally
@@ -37,6 +39,7 @@ npm -g remove eslint-plugin-webdevstudios
 _______
 
 Then install using the steps found [here](https://github.com/WebDevStudios/js-coding-standards).
+
 ________
 
 ## Editor Configuration
