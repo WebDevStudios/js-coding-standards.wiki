@@ -8,6 +8,8 @@ ___________
 
 First, [remove WDS-Coding-Standards](https://github.com/WebDevStudios/php-coding-standards/wiki/Upgrade-Guide#remove-wds-coding-standards)
 
+__________
+
 You do not need to remove the below packages, for instance, if you are using them globally for other standards, etc. But, removing them will ensure better compatibility with `js-coding-standards`.
 
 _______
