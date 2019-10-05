@@ -4,7 +4,11 @@ ____________________
 
 If you are planning on using `js-coding-standards`, and have previously used [WDS-Coding-Standards](https://github.com/WebDevStudios/WDS-Coding-Standards), please follow this guide to upgrade your setup.
 
-## First, [remove WDS-Coding-Standards](https://github.com/WebDevStudios/php-coding-standards/wiki/Upgrade-Guide#remove-wds-coding-standards)
+___________
+
+First, [remove WDS-Coding-Standards](https://github.com/WebDevStudios/php-coding-standards/wiki/Upgrade-Guide#remove-wds-coding-standards)
+
+_________
 
 ## Remove `eslint` if it is installed globally
 
