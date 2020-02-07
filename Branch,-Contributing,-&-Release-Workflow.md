@@ -1,1 +1,1 @@
-[Branch, Contributing, & Release Workflow](https://github.com/WebDevStudios/php-coding-standards/wiki/Branch,-Contributing,-&-Release-Workflow)
+[Branch, Contributing, & Release Workflow &rarr;](https://github.com/WebDevStudios/php-coding-standards/wiki/Branch,-Contributing,-&-Release-Workflow)
