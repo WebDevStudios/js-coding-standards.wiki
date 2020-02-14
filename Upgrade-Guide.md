@@ -1,6 +1,6 @@
 If you are planning on using `js-coding-standards`, and have previously used [WDS-Coding-Standards](https://github.com/WebDevStudios/WDS-Coding-Standards), please follow this guide to upgrade your setup.
 
-**Note, installing js-coding-standards will not just magically work if you have other `.editorconfig`, JS Hint, or other `.eslintrc` files in your project that point to other configurations.**
+**Note, installing js-coding-standards will not just magically work if you have other `.editorconfig`, JS Hint, or other `.eslintrc` files in your project tree that point to other configurations.**
 
 ___________
 
