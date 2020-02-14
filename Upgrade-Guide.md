@@ -12,8 +12,6 @@ __________
 
 You do not need to remove the below packages, for instance, if you are using them globally for other standards, etc. But, removing them will ensure better compatibility with `js-coding-standards`.
 
-_______
-
 Use `npm -g list --depth=0` and see if the below packages are in the list. If it is, it is recommended you remove it from your global install using:
 
 _________
@@ -68,6 +66,6 @@ You'll want to remove the `--config` and `--no-eslintrc` options (or any executa
           "excludes": []
 ```
 
-You'll also want to disable and JSHint setup you might have installed too.
+You'll also want to disable and JSHint setup you might have installed too and look at your `.editorconfig`.
 
 **Your editor specifics may vary.**
