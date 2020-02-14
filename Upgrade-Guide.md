@@ -20,6 +20,8 @@ _________
 npm -g remove eslint
 ```
 
+You do not have to do this step if you want `eslint` installed globally, just ensure your editors are configured to use the version installed with this package, look for `./node_modules/.bin/eslint`.
+
 __________
 
 ## Remove `eslint-config-wordpress` packages if installed globally
@@ -28,6 +30,8 @@ __________
 npm -g remove eslint-config-wordpress
 ```
 
+This step is highly recommended.
+
 _____________
 
 ## Remove `eslint-plugin-webdevstudios` package if installed globally
@@ -35,6 +39,8 @@ _____________
 ```bash
 npm -g remove eslint-plugin-webdevstudios
 ```
+
+This step is highly recommended.
 
 _______
 
