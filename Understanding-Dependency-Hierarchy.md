@@ -11,3 +11,7 @@ By installing `js-coding-standards` you install `@webdevstudios/eslint-config-js
 ### Why
 
 This was done because `eslint` requires prefixes like `eslint-config` or `eslint-plugin` in order to extend through e.g. `eslintrc.js`. Since we wanted to keep our coding standard packages consistent, we wanted to keep the `js-coding-standards` module name.
+
+### Use `~` Ranges
+
+The reason we install `@webdevstudios/*-js-coding-standards` sub-dependancies as `~` ranges is because, say we introduce new rules or changes to rules in one of those sub-packages, those would automatically introduced into `js-coding-standards` which might be locked at a version constraint to lock in certain rules, _we don't want that_. But we do allow PATCH updates because mostly those are going to be fixes, _not_ changes to any rules.
