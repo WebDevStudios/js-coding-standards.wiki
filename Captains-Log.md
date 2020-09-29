@@ -36,3 +36,5 @@ Last Friday I worked on Prettier integration with JS Coding Standards, here are 
 ### Second Session
 
 - Released another patch version [1.2.1](https://github.com/WebDevStudios/js-coding-standards/releases/tag/1.2.1) that uses a [new module](https://www.npmjs.com/package/@webdevstudios/prettier-config-coding-standards) that will dynamically load configurations for other coding standards automatically if they are installed (done in preparation for the possibility that you may install CSS or PHP coding standard configs as well)
+- Found that I had an error in `@webdevstudios/prettier-config-coding-standards` and issued another [patch](https://github.com/WebDevStudios/prettier-config-coding-standards/releases/tag/1.0.1) and published to npmjs.org
+    + Released a new 1.0.1 version of this and it makes it's way into JS coding Standards automatically since PATCHES are allowed upstream now
