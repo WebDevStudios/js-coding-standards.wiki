@@ -1,4 +1,6 @@
-Please see [#wdscodingstandards](https://twitter.com/hashtag/wdscodingstandards?src=hashtag_click&f=live) on Twitter to follow along.
+`@see` [#wdscodingstandards](https://twitter.com/hashtag/wdscodingstandards?src=hashtag_click&f=live) Follow along on Twitter.
+
+---
 
 ## 09.29.2020
 
